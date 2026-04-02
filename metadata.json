@@ -1,0 +1,5 @@
+{
+  "name": "Particle Heart",
+  "description": "A beautiful interactive heart made of particles that react to your touch and burst with energy.",
+  "requestFramePermissions": []
+}
